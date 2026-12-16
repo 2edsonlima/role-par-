@@ -17,11 +17,15 @@ Notifications.setNotificationHandler({
 
 export async function prepararNotificacoes() {
   if (Platform.OS === 'android') {
+  try {
     await Notifications.setNotificationChannelAsync('default', {
-      name: 'Lembretes de eventos',
-      importance: Notifications.AndroidImportance.HIGH,
+      name: 'Eventos',
+      importance: Notifications.AndroidImportance.DEFAULT
     });
+  } catch (e) {
+    console.log('Canal de notificação não configurado:', e.message);
   }
+}
   const { status } = await Notifications.getPermissionsAsync();
   if (status === 'granted') return true;
   const pedido = await Notifications.requestPermissionsAsync();

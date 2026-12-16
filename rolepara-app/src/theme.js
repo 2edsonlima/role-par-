@@ -1,11 +1,11 @@
 export const cores = {
-  fundo: '#14081F',
-  card: '#241038',
-  borda: '#3A2058',
+  fundo: '#1606cc',
+  card: '#1c028c',
+  borda: '#fb8200',
   primaria: '#FF3D81',
   destaque: '#FFC933',
-  texto: '#FFFFFF',
-  muted: '#B9A8CC',
-  input: '#1B0C2D',
+  texto: '#ffffff',
+  muted: '#cca8a8',
+  input: '#1c028c',
   erro: '#FF6B6B',
 };
